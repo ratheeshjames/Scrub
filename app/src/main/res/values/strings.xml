@@ -1,0 +1,138 @@
+<resources>
+    <string name="app_name">Scrub</string>
+    <string name="scrub_badge_offline">Offline Cleaner</string>
+    <string name="scrub_hero_title">Clean text, zero clutter.</string>
+    <string name="scrub_hero_subtitle">Strip citation tags, stray HTML spans, debug JSON payloads, and broken Markdown right on your device.</string>
+    <string name="scrub_ready_pill_label">Engine scaffold ready</string>
+    <string name="scrub_chip_citations">Citation Tags</string>
+    <string name="scrub_chip_html">HTML Spans</string>
+    <string name="scrub_chip_json">Debug JSON</string>
+    <string name="scrub_chip_markdown">Broken Markdown</string>
+    <string name="scrub_icon_description">Scrub emblem</string>
+
+    <!-- Navigation & Search Shell -->
+    <string name="search_placeholder">Search cleaned history…</string>
+    <string name="search_empty_hint">Recent cleaned snippets will appear here as you scrub text.</string>
+    <string name="cd_open_drawer">Open navigation drawer</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_account_switcher">Open account switcher</string>
+    <string name="avatar_initials">RJ</string>
+
+    <!-- Bottom Navigation Destinations -->
+    <string name="nav_clean">Clean</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_history">History</string>
+
+    <!-- Drawer Items -->
+    <string name="drawer_header_subtitle">Offline Text Cleaner</string>
+    <string name="drawer_all_snippets">All Snippets</string>
+    <string name="drawer_starred">Starred</string>
+    <string name="drawer_custom_rules">Custom Rules</string>
+    <string name="drawer_settings">Settings</string>
+
+    <!-- Screen Placeholders -->
+    <string name="placeholder_clean_title">Clean Workspace</string>
+    <string name="placeholder_clean_body">Paste raw model output to strip citation tags, stray HTML spans, debug JSON, and broken Markdown.</string>
+    <string name="placeholder_rules_title">Scrubbing Rules</string>
+    <string name="placeholder_rules_body">Toggle built-in artifact filters and manage custom offline regex patterns.</string>
+    <string name="placeholder_history_title">Cleaned History</string>
+    <string name="placeholder_history_body">Browse saved raw-to-clean snippets stored locally on your device.</string>
+    <string name="placeholder_starred_title">Starred Snippets</string>
+    <string name="placeholder_starred_body">Quickly access pinned clean outputs you reference often.</string>
+    <string name="placeholder_settings_title">Preferences</string>
+    <string name="placeholder_settings_body">Configure offline behavior, clipboard triggers, and theme preferences.</string>
+
+    <!-- Clean Screen -->
+    <string name="clean_summary_title">Ready to scrub</string>
+    <string name="clean_rules_active_subtitle">%1$d rule groups active</string>
+    <string name="clean_action_paste">Paste &amp; Clean</string>
+    <string name="clean_action_copy_last">Copy Last</string>
+    <string name="clean_recent_header">Recent cleaned</string>
+    <string name="clean_empty_title">Nothing cleaned yet</string>
+    <string name="clean_empty_body">Use Paste &amp; Clean or the quick action button below to strip artifacts from raw text.</string>
+    <string name="clean_menu_copy">Copy Clean</string>
+    <string name="clean_menu_diff">View Diff</string>
+    <string name="clean_menu_delete">Delete</string>
+    <string name="cd_snippet_options">Snippet options</string>
+    <string name="clean_copied_message">Copied clean text · %1$d tags stripped</string>
+    <string name="clean_clipboard_empty">Clipboard is empty. Copy raw text or open Blank Scratchpad.</string>
+    <string name="clean_scrubbed_toast">Copied clean text · %1$d tags stripped</string>
+    <string name="clean_deleted_message">Removed snippet from history</string>
+
+    <!-- Artifact Categories & Subtitle -->
+    <string name="artifact_citation">Citation</string>
+    <string name="artifact_html">HTML</string>
+    <string name="artifact_json">JSON</string>
+    <string name="artifact_markdown">Markdown</string>
+    <string name="clean_item_subtitle">%1$d tags stripped · %2$s</string>
+
+    <!-- Rules Screen -->
+    <string name="rules_builtin_header">Built-in Rule Groups</string>
+    <string name="rules_custom_header">Custom Rules</string>
+    <string name="rules_add_button">Add Rule</string>
+    <string name="rules_custom_empty_title">No custom rules yet</string>
+    <string name="rules_custom_empty_body">Add literal strings or custom regex patterns to strip domain-specific artifacts.</string>
+    <string name="rules_deleted_message">Removed custom rule</string>
+    <string name="cd_delete_rule">Delete custom rule</string>
+    <string name="rule_group_citations_title">Grounding &amp; Citations</string>
+    <string name="rule_group_citations_desc">Strips [cite_start], [cite_end], inline [1][2] markers, source_id, and chunk_index tokens.</string>
+    <string name="rule_group_html_title">HTML &amp; Span Artifacts</string>
+    <string name="rule_group_html_desc">Removes &lt;span&gt;, &lt;br&gt;, &amp;nbsp;, and stray XML/UI tags like &lt;thought&gt; or &lt;FollowUp&gt;.</string>
+    <string name="rule_group_debug_title">Debug &amp; Tool-Use Leaks</string>
+    <string name="rule_group_debug_desc">Strips raw {"queries": [...]} payloads and internal double-check monologue lines.</string>
+    <string name="rule_group_markdown_title">Markdown Glitches</string>
+    <string name="rule_group_markdown_desc">Collapses extra blank lines, trims trailing spaces, and fixes punctuation spacing.</string>
+
+    <!-- History Screen -->
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_starred">Starred</string>
+    <string name="history_empty_title">No matching snippets</string>
+    <string name="history_empty_body">Try clearing your search filter or scrub new text from the Clean tab.</string>
+    <string name="history_search_active">Filtering by “%1$s”</string>
+    <string name="cd_toggle_star">Toggle favorite snippet</string>
+
+    <!-- Diff Inspector Sheet -->
+    <string name="diff_segment_clean">Clean</string>
+    <string name="diff_segment_diff">Diff</string>
+    <string name="diff_segment_raw">Raw</string>
+    <string name="diff_copy_clean_text">Copy Clean Text</string>
+
+    <!-- Scratchpad Dialog -->
+    <string name="dialog_close">Close</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="scratchpad_title">Blank Scratchpad</string>
+    <string name="scratchpad_input_hint">Paste or type raw text with citation tags, HTML spans, JSON, or broken Markdown…</string>
+    <string name="scratchpad_action_scrub">Scrub &amp; Save</string>
+
+    <!-- Account Switcher Sheet -->
+    <string name="account_workspace_title">Scrub Workspace</string>
+    <string name="account_workspace_subtitle">Local Workspace · Offline Only</string>
+    <string name="account_export_backup">Export Rules Backup</string>
+    <string name="account_action_preferences">Preferences</string>
+    <string name="account_action_clear_history">Clear History</string>
+    <string name="account_action_about">About Scrub</string>
+    <string name="account_about_subtitle">v1.0 · On-device text cleaner</string>
+    <string name="account_backup_copied">Rules backup copied to clipboard</string>
+    <string name="account_history_cleared">Cleared all saved snippets</string>
+    <string name="account_about_toast">Scrub v1.0 — 100% offline artifact cleaner</string>
+
+    <!-- Add Rule Dialog -->
+    <string name="add_rule_title">New Custom Rule</string>
+    <string name="add_rule_name_label">Rule name</string>
+    <string name="add_rule_name_hint">e.g. Strip footnote tags</string>
+    <string name="add_rule_mode_literal">Literal</string>
+    <string name="add_rule_mode_regex">Regex</string>
+    <string name="add_rule_pattern_label">Pattern</string>
+    <string name="add_rule_pattern_literal_hint">e.g. [END_TRACE]</string>
+    <string name="add_rule_pattern_regex_hint">e.g. \\[[0-9]+\\]</string>
+    <string name="add_rule_category_label">Category</string>
+    <string name="add_rule_invalid_regex">Invalid regular expression syntax</string>
+    <string name="add_rule_confirm">Add Rule</string>
+    <string name="add_rule_added_toast">Added rule: %1$s</string>
+
+    <!-- Speed Dial FAB -->
+    <string name="cd_speed_dial_main">Toggle quick actions</string>
+    <string name="fab_paste_clipboard">Paste Clipboard</string>
+    <string name="fab_new_rule">New Custom Rule</string>
+    <string name="fab_blank_scratchpad">Blank Scratchpad</string>
+</resources>

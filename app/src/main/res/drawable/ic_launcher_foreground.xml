@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back tilted frosted-glass rounded rectangle -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-12">
+        <path
+            android:fillAlpha="0.35"
+            android:pathData="M43,31h22a10,10 0 0,1 10,10v26a10,10 0 0,1 -10,10h-22a10,10 0 0,1 -10,-10v-26a10,10 0 0,1 10,-10z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="75"
+                    android:endY="77"
+                    android:startX="33"
+                    android:startY="31"
+                    android:type="linear">
+                    <item
+                        android:color="#FFFFFF"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#E0F2F1"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Front centered vertical pill/shield with horizontal clean-sweep bar cut through the middle -->
+    <path
+        android:fillAlpha="0.88"
+        android:fillType="evenOdd"
+        android:pathData="M51,30h6a14,14 0 0,1 14,14v20a14,14 0 0,1 -14,14h-6a14,14 0 0,1 -14,-14v-20a14,14 0 0,1 14,-14z M44.5,51.5h19a2.5,2.5 0 0,1 2.5,2.5v0a2.5,2.5 0 0,1 -2.5,2.5h-19a2.5,2.5 0 0,1 -2.5,-2.5v0a2.5,2.5 0 0,1 2.5,-2.5z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="71"
+                android:endY="78"
+                android:startX="37"
+                android:startY="30"
+                android:type="linear">
+                <item
+                    android:color="#FFFFFF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#E0F2F1"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle top-right geometric sparkle accent -->
+    <path
+        android:fillAlpha="0.92"
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,31 L75.6,34.4 L79,36 L75.6,37.6 L74,41 L72.4,37.6 L69,36 L72.4,34.4 Z" />
+</vector>

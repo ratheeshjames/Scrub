@@ -1,0 +1,6 @@
+{
+  "name": "Scrub",
+  "description": "An offline LLM response artifact cleaner that strips citation tags, HTML spans, debug JSON, and broken Markdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

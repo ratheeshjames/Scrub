@@ -1,0 +1,30 @@
+name: Feature or Rule Request
+description: Suggest a new LLM artifact rule pattern or app improvement
+title: "[Feature]: "
+labels: [ "enhancement" ]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Built-in Cleaning Rule
+        - Custom Rules / Regex
+        - Diff Inspector / UI
+        - History & Export
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem & Proposed Solution
+      description: Describe the artifact pattern or workflow improvement you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Before / After Example (for new cleaning rules)
+      description: Provide a sample raw snippet and the expected cleaned output.
+      render: text

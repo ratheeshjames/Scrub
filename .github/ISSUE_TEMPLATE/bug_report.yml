@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a crash, UI issue, or text-cleaning regression in Scrub
+title: "[Bug]: "
+labels: [ "bug", "triage" ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please provide as much detail as possible (without sharing sensitive personal data).
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      description: Version shown in Account Switcher -> About Scrub (e.g. v1.0.0)
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & Android Version
+      placeholder: "e.g. Pixel 8, Android 16 (API 36)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly and include what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: sample_input
+    attributes:
+      label: Sample Input Text (Optional)
+      description: If an artifact failed to strip or valid text was stripped incorrectly, paste a redacted sample here.
+      render: text
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Scrub
+        2. Tap 'Paste & Clean'
+        3. ...
+    validations:
+      required: true
