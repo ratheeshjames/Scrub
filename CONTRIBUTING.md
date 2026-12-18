@@ -8,7 +8,7 @@ Thank you for helping improve **Scrub**. Contributions ranging from new artifact
 
 1. **JDK 21** (Eclipse Temurin recommended)
 2. **Android SDK** with:
-   - `platforms;android-37`
+   - `platforms;android-37.0`
    - `build-tools;37.0.0`
    - `platform-tools`
 3. Clone the repository and prepare the debug keystore if it does not already exist:
