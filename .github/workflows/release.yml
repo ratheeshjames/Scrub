@@ -25,8 +25,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  STORE_PASSWORD: scrub-ci-predefined-store-pass
-  KEY_PASSWORD: scrub-ci-predefined-key-pass
+  STORE_PASSWORD: scrub-ci-predefined-pass
+  KEY_PASSWORD: scrub-ci-predefined-pass
 
 jobs:
   build-and-release:
@@ -99,6 +99,7 @@ jobs:
         shell: bash
         run: |
           KEYSTORE_FILE="${RUNNER_TEMP}/scrub-predefined-release.jks"
+          rm -f "$KEYSTORE_FILE"
           if [ -f "${{ github.workspace }}/my-upload-key.jks" ]; then
             cp "${{ github.workspace }}/my-upload-key.jks" "$KEYSTORE_FILE"
           else
